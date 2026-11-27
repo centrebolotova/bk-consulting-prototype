@@ -98,13 +98,6 @@
   "branch": "hotel"
  },
  {
-  "slug": "grant-na-gostevoj-dom",
-  "type": "гостевой дом",
-  "service": "Грант",
-  "h1": "Грант на гостевой дом: бизнес-план и документы",
-  "branch": "hotel"
- },
- {
   "slug": "proekt-mini-gostinicy",
   "type": "мини-гостиница",
   "service": "Проект",
