@@ -93,7 +93,7 @@ P = [
       photos=[F + x for x in ['wellness-3.jpg', 'wellness-15.jpg', 'wellness-45.jpg', 'poselok-3.jpg', 'poselok-15.jpg', 'poselok-45.jpg', 'park-30.jpg', 'park-45.jpg', 'park-60.jpg']], hero=F + 'wellness-3.jpg',
       videos=[('img/case-wellness.mp4', 'Велнес-отель — выбранная концепция'), ('img/case-poselok.mp4', 'Коттеджный посёлок-отель'), ('img/case-park.mp4', 'Тематический парк-отель')],
       note='Кадры — визуализации концепций из видеопрезентаций. Цифры — расчёт исследования.',
-      services=[('glamping-marketing.html', 'Исследование и окупаемость'), ('glamping-conception.html', 'Концепция и мастер-план'), ('granty.html', 'Гранты и субсидии')]),
+      services=[('glamping-marketing.html', 'Исследование и окупаемость'), ('glamping-conception.html', 'Концепция и мастер-план'), ('glamping-business-plan.html', 'Бизнес-план и финмодель')]),
  dict(slug='park-slonov', name='«Парк слонов», Сочи', type='Концепция и финмодель', place='Сочи', year='',
       lead='Парковая зона с глэмпингом и зоологическим комплексом для слонов в Адлерском районе Сочи. Сложный участок: перепад высот, сейсмичный район.',
       keys=[('3 га', 'участок'), ('150 м', 'перепад высот'), ('концепция', 'и финмодель'), ('до покупки', 'оценка реализуемости')],
