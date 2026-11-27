@@ -726,7 +726,7 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
       <a class="link" href="#get">Что входит</a>
     </div>
     <div class="keys">
-      <div><b><mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 150 000 ₽</mark></b>экспресс-план</div>
+      <div><b>от 150 000 ₽</b>экспресс-план</div>
       <div><b>1–3 недели</b>в зависимости от пакета</div>
       <div><b>3 сценария</b>на 10 лет</div>
       <div><b>По ЮНИДО</b>для банка и инвестора</div>
@@ -783,7 +783,7 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
       <div class="format rv">
         <div><b>Бизнес-план PDF</b>50–80 страниц</div>
         <div><b>Финмодель Excel</b>с изменяемыми параметрами</div>
-        <div><b>Презентация</b>в пакете <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 400 000 ₽</mark></div>
+        <div><b>Презентация</b>в пакете от 400 000 ₽</div>
       </div>
     </div>
   </div>
@@ -834,12 +834,12 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
     <div class="price-card rv">
       <div class="l">
         <div class="eyebrow">Стоимость и сроки</div>
-        <div class="big"><mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 150 000 ₽</mark></div>
+        <div class="big">от 150 000 ₽</div>
         <p style="color:rgba(250,247,241,.75)">Цена зависит от формата объекта и того, для кого готовится документ.</p>
         <ul>
-          <li>Экспресс-план — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 150 000 ₽</mark>, 1–2 недели: для собственного решения</li>
-          <li>Полный бизнес-план по ЮНИДО, 50–80 страниц — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 300 000 ₽</mark>, 2–3 недели</li>
-          <li>Бизнес-план, финмодель и презентация — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 400 000 ₽</mark>, с поддержкой при защите</li>
+          <li>Экспресс-план — от 150 000 ₽, 1–2 недели: для собственного решения</li>
+          <li>Полный бизнес-план по ЮНИДО, 50–80 страниц — от 300 000 ₽, 2–3 недели</li>
+          <li>Бизнес-план, финмодель и презентация — от 400 000 ₽, с поддержкой при защите</li>
         </ul>
         <button class="btn light" data-quiz="1">Обсудить бизнес-план <span class="arrow">→</span></button>
       </div>
@@ -868,7 +868,7 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
     <div class="eyebrow rv">Вопросы</div>
     <h2 class="serif rv" style="margin:14px 0 40px">Частые вопросы о бизнес-плане глэмпинга</h2>
     <div class="faq rv">
-      <details><summary>Сколько стоит бизнес-план глэмпинга?</summary><p>Экспресс-план — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 150 000 ₽</mark>, полный бизнес-план по ЮНИДО — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 300 000 ₽</mark>, пакет с финмоделью и презентацией — <mark class="todo" title="Предложение по цене — подтвердить у Юлии">от 400 000 ₽</mark>. Точную цену называем после созвона.</p></details>
+      <details><summary>Сколько стоит бизнес-план глэмпинга?</summary><p>Экспресс-план — от 150 000 ₽, полный бизнес-план по ЮНИДО — от 300 000 ₽, пакет с финмоделью и презентацией — от 400 000 ₽. Точную цену называем после созвона.</p></details>
       <details><summary>Подойдёт ли бизнес-план глэмпинга для банка?</summary><p>Полный бизнес-план готовится по стандарту ЮНИДО, который понятен банкам. Мы помогаем подготовиться к вопросам кредитного комитета. Решение о кредите принимает банк, и оно зависит также от залога и истории заёмщика.</p></details>
       <details><summary>Что нужно, чтобы начать?</summary><p>Концепция или хотя бы понимание формата, участок, порядок бюджета или смета, условия финансирования. Если концепции и анализа рынка нет, начнём с <a class="link" href="glamping-marketing.html">исследования</a>.</p></details>
       <details><summary>Вы делаете финансовую модель базы отдыха отдельно?</summary><p>Да, можно заказать только финмодель, если бизнес-план не нужен. Модель передаём в Excel с изменяемыми параметрами.</p></details>
@@ -1005,8 +1005,8 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
 
-// калькулятор — логика бота BK: 1,7 млн ₽ на номер или домик, расчёт в обе стороны
-const NORM=1.7; // млн ₽ на номер/домик — как в калькуляторе бота
+// калькулятор: ориентиры Юлии (ноябрь 2026) — номер отеля 2,5–3 млн ₽, домик глэмпинга 5–15 млн ₽; расчёт в обе стороны
+const NORM={glamp:[5,15],base:[5,15],hotel:[2.5,3]}; // млн ₽ на номер/домик, от и до
 const UNIT={glamp:['домик','домика','домиков'],base:['домик','домика','домиков'],hotel:['номер','номера','номеров']};
 const RANGE={glamp:[4,40,10],base:[6,60,16],hotel:[10,100,20]};
 const BUD=[10,200,30];
@@ -1016,8 +1016,9 @@ const plural=(n,f)=>{const a=n%10,b=n%100;return f[(a==1&&b!=11)?0:(a>=2&&a<=4&&
 const money=v=>v<100?(Math.round(v*10)/10).toString().replace('.',','):Math.round(v);
 function setTicks(a,b){ticks.innerHTML=`<span>${a}</span><span>${Math.round((a+b)/2)}</span><span>${b}</span>`}
 function calc(){const n=+range.value;
-  if(mode==='units'){units.textContent=n;sum.textContent='≈ '+money(n*NORM)+' млн ₽'}
-  else{units.textContent=n+' млн ₽';const k=Math.floor(n/NORM);sum.textContent='≈ '+k+' '+plural(k,UNIT[fmt])}}
+  const[a,b]=NORM[fmt];
+  if(mode==='units'){units.textContent=n;sum.textContent=money(n*a)+'–'+money(n*b)+' млн ₽'}
+  else{units.textContent=n+' млн ₽';const k1=Math.floor(n/b),k2=Math.floor(n/a);sum.textContent=(k1===k2?k2:k1+'–'+k2)+' '+plural(k2,UNIT[fmt])}}
 function setup(){if(mode==='units'){const[a,b,c]=RANGE[fmt];range.min=a;range.max=b;range.step=1;range.value=c;ul.textContent='Сколько '+UNIT[fmt][2];setTicks(a,b)}
   else{const[a,b,c]=BUD;range.min=a;range.max=b;range.step=5;range.value=c;ul.textContent='Бюджет';setTicks(a,b)}
   const lab=document.querySelector('#calc .result .eyebrow');if(lab)lab.textContent=mode==='units'?'Ориентир вложений':'Можно построить примерно';calc()}
