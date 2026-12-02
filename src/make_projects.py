@@ -163,7 +163,10 @@ def page(p, nxt):
         extra += f'''<div class="vid rv" style="margin-top:48px;max-width:900px"><div class="ph"><video muted loop playsinline preload="none" poster="{p['video'][:-4]}.jpg" data-src="{p['video']}"></video></div><div class="meta">Видеопрезентация концепции</div></div>'''
     note = f'<p class="rv" style="margin-top:20px;font-size:13px;color:var(--stone)">{p["note"]}</p>' if p.get('note') else ''
     title = re.sub(r'<[^>]+>', '', p['name'])
-    desc = re.sub(r'<[^>]+>', '', p['lead'])[:155]
+    desc = re.sub(r'<[^>]+>', '', p['lead']).strip()
+    if len(desc) < 120:
+        desc = (desc.rstrip('.') + '. Задача, решения и результат проекта.')
+    desc = desc[:158].rsplit(' ', 1)[0] if len(desc) > 158 else desc
     return (head + f'<title>{title} — проект BK consulting</title>\n<meta name="description" content="{H.escape(desc)}">\n'
             + base[base.index('<link rel="preconnect"'):base.index('</head>')] + after_head + f'''<!-- 1. Первый экран -->
 <section class="svc-hero" style="padding:0">
