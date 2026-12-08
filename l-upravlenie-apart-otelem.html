@@ -379,6 +379,16 @@ footer .logo{color:var(--paper)}
 @media (max-width:600px){.svc-grid{grid-template-columns:1fr}.svc{min-height:auto}}
 @media (min-width:981px){.svc-grid .svc:last-child:nth-child(3n+1){grid-column:1/-1;min-height:auto}}
 
+/* читаемость белого текста на первом экране (правка Юли 05.12: на телефоне подзаголовок терялся на светлом фото/видео) */
+.hero:after{background:linear-gradient(180deg,rgba(20,18,15,.45) 0%,rgba(20,18,15,.25) 30%,rgba(20,18,15,.6) 60%,rgba(20,18,15,.78) 100%)}
+.hero h1,.hero p.lead,.hero .eyebrow,.svc-hero h1,.svc-hero .lead,.svc-hero .eyebrow{text-shadow:0 1px 18px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.35)}
+.hero p.lead,.svc-hero .lead{opacity:1}
+@media (max-width:980px){
+  .hero:after{background:linear-gradient(180deg,rgba(20,18,15,.5) 0%,rgba(20,18,15,.55) 35%,rgba(20,18,15,.78) 65%,rgba(20,18,15,.88) 100%)}
+  .svc-hero:after{background:linear-gradient(180deg,rgba(20,18,15,.5) 0%,rgba(20,18,15,.55) 35%,rgba(20,18,15,.8) 70%,rgba(20,18,15,.9) 100%)}
+}
+body[data-hero=split] .hero h1,body[data-hero=split] .hero p.lead,body[data-hero=split] .hero .eyebrow{text-shadow:none}
+
 /* ===== первый экран: варианты ===== */
 .hero-media{position:absolute;inset:0;overflow:hidden;background:#1b1a18}
 .hero-media>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
