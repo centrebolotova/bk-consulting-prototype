@@ -321,8 +321,10 @@ QUIZ_TO_TILDA = r'''
     var f=tform();if(!f){console.warn('BK: на странице нет формы Тильды для квиза');return}
     var c=contact();
     var set=function(n,v){var el=f.querySelector('[name="'+n+'"]');if(el){el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}))}};
-    set('Name',c[0]?c[0].value.trim():'');set('Phone',c[1]?c[1].value.trim():'');
-    set('Comments',answers().join('\n')+'\nСтраница: '+location.pathname);
+    // Тильда отклоняет имя с цифрами, тире, точками и т.п. — оставляем буквы и пробелы, исходное имя кладём в комментарий
+    var raw=c[0]?c[0].value.trim():'',nm=raw.replace(/[^A-Za-zА-Яа-яЁё ]+/g,' ').replace(/\s+/g,' ').trim();
+    set('Name',nm);set('Phone',c[1]?c[1].value.trim():'');
+    set('Comments',(raw&&raw!==nm?'Имя: '+raw+'\n':'')+answers().join('\n')+'\nСтраница: '+location.pathname);
     var b=f.querySelector('[type=submit],.t-submit');if(b)b.click()}
   // без телефона дальше не пускаем
   document.addEventListener('click',function(e){
