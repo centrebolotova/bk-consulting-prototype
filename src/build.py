@@ -95,6 +95,31 @@ def fix_links(s, name):
         s = s.replace('<a class="link" href="#">Все проекты', '<a class="link" href="proekty.html">Все проекты')
     return s
 
+# пустые alt у фото: подпись по первому заголовку того же раздела, иначе по H1 страницы (поиск по картинкам)
+def fill_alts(s):
+    def txt(h):
+        return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h)).strip().replace('"', '&quot;')
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
+    page = txt(h1.group(1)) if h1 else ''
+    out_, pos = [], 0
+    for m in re.finditer(r'<img\b[^>]*\balt=""[^>]*>', s):
+        tag = m.group(0)
+        if 'logo-d' in tag:
+            continue
+        st = s.rfind('<section', 0, m.start())
+        en = s.find('</section>', m.end())
+        sec = s[st:en] if st != -1 and en != -1 and s.rfind('</section>', 0, m.start()) < st else ''
+        if not sec or 'id="quiz"' in sec:
+            continue   # меню, подвал, квиз — декоративные картинки, alt пустой
+        hm = re.search(r'<h[123][^>]*>(.*?)</h[123]>', sec, re.S)
+        alt = txt(hm.group(1)) if hm and not s.startswith('<section class="cta"', st) else page
+        if not alt:
+            continue
+        out_.append(s[pos:m.start()] + tag.replace('alt=""', f'alt="{alt}"', 1))
+        pos = m.end()
+    out_.append(s[pos:])
+    return ''.join(out_)
+
 for f in sorted(p for p in src.glob('*.html') if not p.name.startswith('_')):
     s = f.read_text(encoding='utf-8')
     s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + NOINDEX, 1)  # прототип не должен попадать в поиск
@@ -113,5 +138,6 @@ for f in sorted(p for p in src.glob('*.html') if not p.name.startswith('_')):
     for a, z in ISH_MAP.items():
         s = s.replace(a, z)
     s = fix_links(s, f.name)
+    s = fill_alts(s)
     (out / f.name).write_text(s, encoding='utf-8')
     print('собрано', f.name, len(s))

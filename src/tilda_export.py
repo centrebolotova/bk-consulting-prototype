@@ -245,6 +245,7 @@ def main(page):
     body = body.replace('</body>', '').replace('</html>', '')
     body = re.sub(r'<script>.*?</script>', '', body, flags=re.S)
     body = re.sub(r'<p[^>]*>В прототипе ничего не отправляется\.</p>', '', body)
+    body = re.sub(r'(<mark class="todo")\s+title="[^"]*"', r'\1', body)   # служебные подсказки «подтвердить у Юлии» посетителю не показываем
     root = parse(body)
     missing = set()
     blocks = []

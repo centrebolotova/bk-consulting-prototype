@@ -185,7 +185,8 @@ footer .logo{color:var(--paper)}
 .legal{margin-top:64px;padding-top:24px;border-top:1px solid rgba(250,247,241,.12);display:flex;justify-content:space-between;font-size:12px;color:rgba(250,247,241,.4)}
 
 /* появление при прокрутке */
-.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transition:opacity .45s ease}
+h1,h2,h3{text-wrap:balance}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero-media>*{animation:none!important}}
 
@@ -664,6 +665,7 @@ header:has(.dd:hover),header:has(.dd:focus-within){background:rgba(250,247,241,.
 
 /* таблица сравнения концепций */
 .ptable{margin-top:48px;overflow-x:auto}
+@media (max-width:700px){.ptable::before{content:"Таблица листается вбок →";display:block;position:sticky;left:0;font-size:13px;color:var(--stone);margin-bottom:10px}}
 .ptable table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
 .ptable th,.ptable td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left}
 .ptable tr:first-child th{font-family:var(--serif);font-weight:400;font-size:20px;border-bottom:1px solid var(--ink)}
@@ -755,7 +757,7 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
 
 <section id="get" class="steps-wrap">
   <div class="wrap toc">
-    <div class="doc rv"><div class="pgal" style="columns:1"><a class="gi rv" href="library/altai-koncept/Image20.jpg" data-lb><img loading="lazy" src="library/altai-koncept/Image20.jpg" alt="загородный отель"></a><a class="gi rv" href="library/sait/DSC_5339.jpg" data-lb><img loading="lazy" src="library/sait/DSC_5339.jpg" alt="загородный отель"></a><a class="gi rv" href="library/altai-koncept/Image6.jpg" data-lb><img loading="lazy" src="library/altai-koncept/Image6.jpg" alt="загородный отель"></a></div></div>
+    <div class="doc rv"><div class="pgal" style="columns:1"><a class="gi rv" href="library/altai-koncept/Image20.jpg" data-lb><img loading="lazy" src="library/altai-koncept/Image20.jpg" alt="Загородный отель — фото проекта"></a><a class="gi rv" href="library/sait/DSC_5339.jpg" data-lb><img loading="lazy" src="library/sait/DSC_5339.jpg" alt="Загородный отель — фото проекта"></a><a class="gi rv" href="library/altai-koncept/Image6.jpg" data-lb><img loading="lazy" src="library/altai-koncept/Image6.jpg" alt="Загородный отель — фото проекта"></a></div></div>
     <div>
       <div class="eyebrow rv">Что вы получаете</div>
       <h2 class="serif rv" style="margin:14px 0 36px">Проект и концепция загородного отеля</h2>
@@ -782,18 +784,18 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
         <ul><li>Срок — 2–6 недель</li><li>Фиксированная цена после первой встречи</li><li>Работаем по всей России</li></ul>
         <button class="btn light" data-quiz>Обсудить загородный отель <span class="arrow">→</span></button>
       </div>
-      <div class="r"><img src="library/altai-koncept/Image20.jpg" alt=""></div>
+      <div class="r"><img src="library/altai-koncept/Image20.jpg" alt="Загородный отель: концепция и проект"></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap story">
-    <div class="ph rv"><img src="library/sait/DSC_5339.jpg" alt=""></div>
+    <div class="ph rv"><img src="library/sait/DSC_5339.jpg" alt="Концепция у реки, Усть-Сема"></div>
     <div>
       <div class="eyebrow rv">Из практики</div>
       <h3 class="rv">Концепция у реки, Усть-Сема</h3>
-      <p class="rv">Посмотрите, как мы работали с похожим объектом: задача, что сделали и результат.</p>
+      <p class="rv">Два гектара в сосновом лесу на берегу реки в Республике Алтай: изучили регион и гостей, придумали комплекс из корпуса, домиков, костровой и велнеса. Владелец получил чертежи, 29 визуализаций и буклет с бизнес-планом и с ними вышел к инвесторам.</p>
       <a class="link rv" href="proekt-altai.html">Подробнее о проекте →</a>
     </div>
   </div>
@@ -810,13 +812,13 @@ footer .grid{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}
 <section>
   <div class="wrap">
     <div class="eyebrow rv" style="margin-bottom:24px">Ещё по теме</div>
-    <div class="more rv"><a href="l-upravlenie-zagorodnym-otelem.html">Управление загородного отеля <span>→</span></a><a href="conception.html">Проект и концепция — подробно <span>→</span></a></div>
+    <div class="more rv"><a href="l-upravlenie-zagorodnym-otelem.html">Управление загородным отелем <span>→</span></a><a href="conception.html">Проект и концепция — подробно <span>→</span></a></div>
     <p class="rv" style="margin-top:28px;font-size:15px;color:var(--ink-2)">Проект и концепция для других объектов: <a class="link" href="l-proekt-bazy-otdyha.html">База отдыха</a> · <a class="link" href="l-proekt-turbazy.html">Турбаза</a> · <a class="link" href="l-proekt-kempinga.html">Кемпинг</a> · <a class="link" href="l-proekt-mini-gostinicy.html">Мини-гостиница</a> · <a class="link" href="l-proekt-turisticheskogo-kompleksa.html">Туристический комплекс</a> · <a class="link" href="l-proekt-eko-otelya.html">Эко-отель</a></p>
   </div>
 </section>
 
 <section class="cta">
-  <img src="library/altai-koncept/Image6.jpg" alt="">
+  <img src="library/altai-koncept/Image6.jpg" alt="Загородный отель: концепция и проект">
   <div class="wrap">
     <div>
       <div class="eyebrow rv" style="color:rgba(250,247,241,.7)">Начать</div>
@@ -919,8 +921,8 @@ const onScroll=()=>{const y=scrollY;hdr.classList.toggle('solid',y>innerHeight*0
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 // плавное появление блоков
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 200px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*40+'ms';io.observe(el)});
 
 // калькулятор: ориентиры Юлии (ноябрь 2026) — номер отеля 2,5–3 млн ₽, домик глэмпинга 5–15 млн ₽; расчёт в обе стороны
 const NORM={glamp:[5,15],base:[5,15],hotel:[2.5,3]}; // млн ₽ на номер/домик, от и до

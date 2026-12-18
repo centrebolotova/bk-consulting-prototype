@@ -4,8 +4,8 @@ const onScroll=()=>{const y=scrollY;hdr.classList.toggle('solid',y>innerHeight*0
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 // плавное появление блоков
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 200px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*40+'ms';io.observe(el)});
 
 // калькулятор: ориентиры Юлии (ноябрь 2026) — номер отеля 2,5–3 млн ₽, домик глэмпинга 5–15 млн ₽; расчёт в обе стороны
 const NORM={glamp:[5,15],base:[5,15],hotel:[2.5,3]}; // млн ₽ на номер/домик, от и до
